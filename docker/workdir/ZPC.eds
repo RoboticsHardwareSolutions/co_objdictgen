@@ -1,0 +1,1303 @@
+[FileInfo]
+FileName=ZPC.eds
+FileVersion=0x00
+FileRevision=1
+LastEDS=
+EDSVersion=4.0
+Description=EDS for zero pressure controller
+CreationTime=9:03AM
+CreationDate=01-21-2023
+CreatedBy=DocPillman
+ModificationTime=3:45PM
+ModificationDate=06-11-2023
+ModifiedBy=DocPillman
+
+[DeviceInfo]
+VendorName=ZPC Zero pressure controller
+VendorNumber=0x0069666D
+ProductName=ZPC Zero pressure controller
+ProductNumber=0x00000001
+RevisionNumber=0
+BaudRate_10=1
+BaudRate_20=1
+BaudRate_50=1
+BaudRate_125=1
+BaudRate_250=1
+BaudRate_500=1
+BaudRate_800=1
+BaudRate_1000=1
+SimpleBootUpMaster=0
+SimpleBootUpSlave=1
+Granularity=8
+DynamicChannelsSupported=0
+CompactPDO=0
+GroupMessaging=0
+NrOfRXPDO=2
+NrOfTXPDO=1
+LSS_Supported=0
+
+[DummyUsage]
+Dummy0001=0
+Dummy0002=0
+Dummy0003=0
+Dummy0004=0
+Dummy0005=0
+Dummy0006=0
+Dummy0007=0
+
+[Comments]
+Lines=0
+
+[MandatoryObjects]
+SupportedObjects=3
+1=0x1000
+2=0x1001
+3=0x1018
+
+[1000]
+ParameterName=Device type
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0007
+AccessType=ro
+DefaultValue=0x00000001
+PDOMapping=0
+
+[1001]
+ParameterName=Error register
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=ro
+DefaultValue=0
+PDOMapping=0
+
+[1018]
+ParameterName=Identity Object
+ObjectType=0x9
+;StorageLocation=RAM
+SubNumber=0x5
+
+[1018sub0]
+ParameterName=number of entries
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=ro
+HighLimit=4
+LowLimit=1
+DefaultValue=4
+PDOMapping=0
+
+[1018sub1]
+ParameterName=Vendor ID
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0007
+AccessType=ro
+DefaultValue=0x00000002
+PDOMapping=0
+
+[1018sub2]
+ParameterName=Product code
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0007
+AccessType=ro
+DefaultValue=
+PDOMapping=0
+
+[1018sub3]
+ParameterName=Revision number
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0007
+AccessType=ro
+DefaultValue=
+PDOMapping=0
+
+[1018sub4]
+ParameterName=Serial number
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0007
+AccessType=ro
+DefaultValue=
+PDOMapping=0
+
+[OptionalObjects]
+SupportedObjects=21
+1=0x1003
+2=0x1005
+3=0x1006
+4=0x1008
+5=0x1009
+6=0x100A
+7=0x100C
+8=0x100D
+9=0x1010
+10=0x1011
+11=0x1014
+12=0x1016
+13=0x1017
+14=0x1400
+15=0x1401
+16=0x1600
+17=0x1601
+18=0x1800
+19=0x1A00
+20=0x6000
+21=0x6200
+
+[1003]
+ParameterName=Pre-defined error field
+ObjectType=0x8
+;StorageLocation=RAM
+SubNumber=0x5
+
+[1003sub0]
+ParameterName=Number of errors
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=rw
+DefaultValue=0
+PDOMapping=0
+
+[1003sub1]
+ParameterName=standard error field
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0007
+AccessType=ro
+DefaultValue=0
+PDOMapping=0
+
+[1003sub2]
+ParameterName=standard error field
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0007
+AccessType=ro
+DefaultValue=0
+PDOMapping=0
+
+[1003sub3]
+ParameterName=standard error field
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0007
+AccessType=ro
+DefaultValue=0
+PDOMapping=0
+
+[1003sub4]
+ParameterName=standard error field
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0007
+AccessType=ro
+DefaultValue=0
+PDOMapping=0
+
+[1005]
+ParameterName=COB-ID SYNC message
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0007
+AccessType=rw
+DefaultValue=0x00000080
+PDOMapping=0
+
+[1006]
+ParameterName=Communication cycle period
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0007
+AccessType=rw
+DefaultValue=0
+PDOMapping=0
+
+[1008]
+ParameterName=Manufacturer device name
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0009
+AccessType=ro
+DefaultValue=Zero Pressure Controller
+PDOMapping=0
+
+[1009]
+ParameterName=Manufacturer hardware version
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0009
+AccessType=ro
+DefaultValue=0.1.0
+PDOMapping=0
+
+[100A]
+ParameterName=Manufacturer software version
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0009
+AccessType=ro
+DefaultValue=0.1.0
+PDOMapping=0
+
+[100C]
+ParameterName=Guard time
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0006
+AccessType=rw
+DefaultValue=0
+PDOMapping=0
+
+[100D]
+ParameterName=Life time factor
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=rw
+DefaultValue=0
+PDOMapping=0
+
+[1010]
+ParameterName=Store parameters
+ObjectType=0x8
+;StorageLocation=RAM
+SubNumber=0x2
+
+[1010sub0]
+ParameterName=Largest sub-index supported
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=ro
+HighLimit=127
+LowLimit=1
+DefaultValue=1
+PDOMapping=0
+
+[1010sub1]
+ParameterName=Save all parameters
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0007
+AccessType=rw
+DefaultValue=
+PDOMapping=0
+
+[1011]
+ParameterName=Restore default parameters
+ObjectType=0x8
+;StorageLocation=RAM
+SubNumber=0x2
+
+[1011sub0]
+ParameterName=Largest sub-index supported
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=ro
+HighLimit=127
+LowLimit=1
+DefaultValue=1
+PDOMapping=0
+
+[1011sub1]
+ParameterName=Restore all default parameters
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0007
+AccessType=rw
+DefaultValue=
+PDOMapping=0
+
+[1014]
+ParameterName=COB-ID EMCY message
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0007
+AccessType=rw
+HighLimit=0x80003FFF
+LowLimit=1
+DefaultValue=$NODEID+0x00000080
+PDOMapping=0
+
+[1016]
+ParameterName=Consumer heartbeat time
+ObjectType=0x8
+;StorageLocation=RAM
+SubNumber=0x2
+
+[1016sub0]
+ParameterName=Number of entries
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=ro
+DefaultValue=1
+PDOMapping=0
+
+[1016sub1]
+ParameterName=Consumer heartbeat time of first Node
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0007
+AccessType=rw
+HighLimit=0x007FFFFF
+LowLimit=0
+DefaultValue=0
+PDOMapping=0
+
+[1017]
+ParameterName=Producer heartbeat time
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0006
+AccessType=rw
+DefaultValue=0
+PDOMapping=0
+
+[1400]
+ParameterName=1. receive PDO parameter
+ObjectType=0x9
+;StorageLocation=RAM
+SubNumber=0x3
+
+[1400sub0]
+ParameterName=number of entries
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=ro
+HighLimit=5
+LowLimit=2
+DefaultValue=2
+PDOMapping=0
+
+[1400sub1]
+ParameterName=COB-ID used by PDO
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0007
+AccessType=rw
+DefaultValue=0x181
+PDOMapping=0
+
+[1400sub2]
+ParameterName=transmission type
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=rw
+DefaultValue=0x01
+PDOMapping=0
+
+[1401]
+ParameterName=2. receive PDO parameter
+ObjectType=0x9
+;StorageLocation=RAM
+SubNumber=0x3
+
+[1401sub0]
+ParameterName=number of entries
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=ro
+HighLimit=5
+LowLimit=2
+DefaultValue=2
+PDOMapping=0
+
+[1401sub1]
+ParameterName=COB-ID used by PDO
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0007
+AccessType=rw
+DefaultValue=0x182
+PDOMapping=0
+
+[1401sub2]
+ParameterName=transmission type
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=rw
+DefaultValue=0x01
+PDOMapping=0
+
+[1600]
+ParameterName=1. receive PDO mapping
+ObjectType=0x9
+;StorageLocation=RAM
+SubNumber=0x5
+
+[1600sub0]
+ParameterName=number of mapped objects
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=rw
+HighLimit=8
+LowLimit=0
+DefaultValue=0x04
+PDOMapping=0
+
+[1600sub1]
+ParameterName=1. mapped object
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0007
+AccessType=rw
+DefaultValue=0x62000108
+PDOMapping=0
+
+[1600sub2]
+ParameterName=2. mapped object
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0007
+AccessType=rw
+DefaultValue=0x62000208
+PDOMapping=0
+
+[1600sub3]
+ParameterName=3. mapped object
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0007
+AccessType=rw
+DefaultValue=0x62000308
+PDOMapping=0
+
+[1600sub4]
+ParameterName=4. mapped object
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0007
+AccessType=rw
+DefaultValue=0x62000408
+PDOMapping=0
+
+[1601]
+ParameterName=2. receive PDO mapping
+ObjectType=0x9
+;StorageLocation=RAM
+SubNumber=0x5
+
+[1601sub0]
+ParameterName=number of mapped objects
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=rw
+HighLimit=8
+LowLimit=0
+DefaultValue=0x04
+PDOMapping=0
+
+[1601sub1]
+ParameterName=1. mapped object
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0007
+AccessType=rw
+DefaultValue=0x62000508
+PDOMapping=0
+
+[1601sub2]
+ParameterName=2. mapped object
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0007
+AccessType=rw
+DefaultValue=0x62000608
+PDOMapping=0
+
+[1601sub3]
+ParameterName=3. mapped object
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0007
+AccessType=rw
+DefaultValue=0x62000708
+PDOMapping=0
+
+[1601sub4]
+ParameterName=4. mapped object
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0007
+AccessType=rw
+DefaultValue=0x62000808
+PDOMapping=0
+
+[1800]
+ParameterName=1. transmit PDO parameter
+ObjectType=0x9
+;StorageLocation=RAM
+SubNumber=0x5
+
+[1800sub0]
+ParameterName=number of entries
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=ro
+HighLimit=5
+LowLimit=2
+DefaultValue=5
+PDOMapping=0
+
+[1800sub1]
+ParameterName=COB-ID used by PDO
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0007
+AccessType=rw
+DefaultValue=$NODEID+0x00000180
+PDOMapping=0
+
+[1800sub2]
+ParameterName=transmission type
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=rw
+DefaultValue=0x01
+PDOMapping=0
+
+[1800sub3]
+ParameterName=inhibit timer
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0006
+AccessType=rw
+DefaultValue=0
+PDOMapping=0
+
+[1800sub5]
+ParameterName=event timer
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0006
+AccessType=rw
+DefaultValue=0
+PDOMapping=0
+
+[1A00]
+ParameterName=1. transmit PDO mapping
+ObjectType=0x9
+;StorageLocation=RAM
+SubNumber=0x5
+
+[1A00sub0]
+ParameterName=number of mapped objects
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=rw
+HighLimit=8
+LowLimit=0
+DefaultValue=0x04
+PDOMapping=0
+
+[1A00sub1]
+ParameterName=1. mapped object
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0007
+AccessType=rw
+DefaultValue=0x60000108
+PDOMapping=0
+
+[1A00sub2]
+ParameterName=2. mapped object
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0007
+AccessType=rw
+DefaultValue=0x60000208
+PDOMapping=0
+
+[1A00sub3]
+ParameterName=3. mapped object
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0007
+AccessType=rw
+DefaultValue=0x60000308
+PDOMapping=0
+
+[1A00sub4]
+ParameterName=4. mapped object
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0007
+AccessType=rw
+DefaultValue=0x60000408
+PDOMapping=0
+
+[6000]
+ParameterName=Binary inputs
+ObjectType=0x8
+;StorageLocation=RAM
+SubNumber=0x5
+
+[6000sub0]
+ParameterName=number of elements
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=ro
+DefaultValue=0x04
+PDOMapping=0
+
+[6000sub1]
+ParameterName=NodeID
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=ro
+DefaultValue=
+PDOMapping=1
+
+[6000sub2]
+ParameterName=cntMotors
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=ro
+DefaultValue=
+PDOMapping=1
+
+[6000sub3]
+ParameterName=iSensor
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=ro
+DefaultValue=
+PDOMapping=1
+
+[6000sub4]
+ParameterName=res
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=ro
+DefaultValue=
+PDOMapping=1
+
+[6200]
+ParameterName=Binary outputs
+ObjectType=0x8
+;StorageLocation=RAM
+SubNumber=0x9
+
+[6200sub0]
+ParameterName=number of elements
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=ro
+DefaultValue=0x08
+PDOMapping=0
+
+[6200sub1]
+ParameterName=myNodeID
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=wo
+DefaultValue=
+PDOMapping=1
+
+[6200sub2]
+ParameterName=iMotors
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=wo
+DefaultValue=
+PDOMapping=1
+
+[6200sub3]
+ParameterName=res1
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=wo
+DefaultValue=
+PDOMapping=1
+
+[6200sub4]
+ParameterName=res2
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=wo
+DefaultValue=
+PDOMapping=1
+
+[6200sub5]
+ParameterName=foreignNodeID
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=wo
+DefaultValue=
+PDOMapping=1
+
+[6200sub6]
+ParameterName=cntMotors
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=wo
+DefaultValue=
+PDOMapping=1
+
+[6200sub7]
+ParameterName=iSensor
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=wo
+DefaultValue=
+PDOMapping=1
+
+[6200sub8]
+ParameterName=res3
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=wo
+DefaultValue=
+PDOMapping=1
+
+[ManufacturerObjects]
+SupportedObjects=10
+1=0x2000
+2=0x2010
+3=0x2011
+4=0x2012
+5=0x2014
+6=0x20F0
+7=0x20F2
+8=0x20F4
+9=0x20F5
+10=0x20F6
+
+[2000]
+ParameterName=IO configuration
+ObjectType=0x8
+;StorageLocation=RAM
+SubNumber=0xB
+
+[2000sub0]
+ParameterName=number of elements
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=ro
+DefaultValue=0x0A
+PDOMapping=0
+
+[2000sub1]
+ParameterName=SC1 Out config (1 - Speed; 2 RUN C)
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=rw
+DefaultValue=1
+PDOMapping=0
+
+[2000sub2]
+ParameterName=SC2 Out config (1 - Speed; 2 RUN C)
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=rw
+DefaultValue=1
+PDOMapping=0
+
+[2000sub3]
+ParameterName=SC3 Out config (1 - Speed; 2 RUN C)
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=rw
+DefaultValue=1
+PDOMapping=0
+
+[2000sub4]
+ParameterName=SC4 Out config (1 - Speed; 2 RUN C)
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=rw
+DefaultValue=1
+PDOMapping=0
+
+[2000sub5]
+ParameterName=S1 Input config  (1 - active; 0 - active)
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=rw
+DefaultValue=1
+PDOMapping=0
+
+[2000sub6]
+ParameterName=S2 Input config  (1 - active; 0 - active)
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=rw
+DefaultValue=1
+PDOMapping=0
+
+[2000sub7]
+ParameterName=S3 Input config  (1 - active; 0 - active)
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=rw
+DefaultValue=1
+PDOMapping=0
+
+[2000sub8]
+ParameterName=S4 Input config  (1 - active; 0 - active)
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=rw
+DefaultValue=1
+PDOMapping=0
+
+[2000sub9]
+ParameterName=Fault Inputs config ( 0 - active;1-active)
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=rw
+DefaultValue=1
+PDOMapping=0
+
+[2000subA]
+ParameterName=Sensor Inputs config ( 0 - active;1-active)
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=rw
+DefaultValue=1
+PDOMapping=0
+
+[2010]
+ParameterName=Outputs state
+ObjectType=0x8
+;StorageLocation=RAM
+SubNumber=0x5
+
+[2010sub0]
+ParameterName=number of elements
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=ro
+DefaultValue=0x04
+PDOMapping=0
+
+[2010sub1]
+ParameterName=Outputs channel 1 (bits: 1-A;2-B;3-C;4-R;)
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=rw
+DefaultValue=
+PDOMapping=1
+
+[2010sub2]
+ParameterName=Outputs channel 2 (bits: 1-A;2-B;3-C;4-R;)
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=rw
+DefaultValue=
+PDOMapping=1
+
+[2010sub3]
+ParameterName=Outputs channel 3 (bits: 1-A;2-B;3-C;4-R;)
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=rw
+DefaultValue=
+PDOMapping=1
+
+[2010sub4]
+ParameterName=Outputs channel 4 (bits: 1-A;2-B;3-C;4-R;)
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=rw
+DefaultValue=
+PDOMapping=1
+
+[2011]
+ParameterName=Communication IO state
+ObjectType=0x9
+;StorageLocation=RAM
+SubNumber=0x6
+
+[2011sub0]
+ParameterName=number of elements
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=ro
+DefaultValue=0x05
+PDOMapping=0
+
+[2011sub1]
+ParameterName=From previous node signal real
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=ro
+DefaultValue=0
+PDOMapping=1
+
+[2011sub2]
+ParameterName=From previous node signal emulated
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=rw
+DefaultValue=0
+PDOMapping=1
+
+[2011sub3]
+ParameterName=To the next node signal
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=rw
+DefaultValue=0
+PDOMapping=1
+
+[2011sub4]
+ParameterName=is next node connected real
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=ro
+DefaultValue=0
+PDOMapping=1
+
+[2011sub5]
+ParameterName=is next node connected simulate
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=rw
+DefaultValue=0
+PDOMapping=1
+
+[2012]
+ParameterName=Speed Anolog Outputs state
+ObjectType=0x8
+;StorageLocation=RAM
+SubNumber=0x5
+
+[2012sub0]
+ParameterName=number of elements
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=ro
+DefaultValue=0x04
+PDOMapping=0
+
+[2012sub1]
+ParameterName=S1 output state
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0006
+AccessType=rwr
+DefaultValue=0
+PDOMapping=1
+
+[2012sub2]
+ParameterName=S2 output state
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0006
+AccessType=rwr
+DefaultValue=0
+PDOMapping=1
+
+[2012sub3]
+ParameterName=S3 output state
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0006
+AccessType=rwr
+DefaultValue=0
+PDOMapping=1
+
+[2012sub4]
+ParameterName=S4 output state
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0006
+AccessType=rwr
+DefaultValue=0
+PDOMapping=1
+
+[2014]
+ParameterName=Inputs state
+ObjectType=0x8
+;StorageLocation=RAM
+SubNumber=0x5
+
+[2014sub0]
+ParameterName=number of elements
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=ro
+DefaultValue=0x04
+PDOMapping=0
+
+[2014sub1]
+ParameterName=Inputs channel 1(bits:1-Sensor;2-Fault)
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=ro
+DefaultValue=0
+PDOMapping=1
+
+[2014sub2]
+ParameterName=Inputs channel 2(bits:1-Sensor;2-Fault)
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=ro
+DefaultValue=0
+PDOMapping=1
+
+[2014sub3]
+ParameterName=Inputs channel 3(bits:1-Sensor;2-Fault)
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=ro
+DefaultValue=0
+PDOMapping=1
+
+[2014sub4]
+ParameterName=Inputs channel 4(bits:1-Sensor;2-Fault)
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=ro
+DefaultValue=0
+PDOMapping=1
+
+[20F0]
+ParameterName=Node id switch
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=rw
+HighLimit=127
+LowLimit=1
+DefaultValue=0x20
+PDOMapping=0
+
+[20F2]
+ParameterName=Bit rate switch
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=rw
+HighLimit=7
+LowLimit=0
+DefaultValue=0x04
+PDOMapping=0
+
+[20F4]
+ParameterName=Auto Start
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0006
+AccessType=rw
+HighLimit=5000
+LowLimit=0
+DefaultValue=0x00
+PDOMapping=0
+
+[20F5]
+ParameterName=Motion settimgs
+ObjectType=0x8
+;StorageLocation=RAM
+SubNumber=0x3
+
+[20F5sub0]
+ParameterName=Highest sub-index supported
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=ro
+DefaultValue=0x02
+PDOMapping=0
+
+[20F5sub1]
+ParameterName=Value type 
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0003
+AccessType=rw
+DefaultValue=1
+PDOMapping=0
+
+[20F5sub2]
+ParameterName=Conveyors speed 
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0003
+AccessType=rw
+DefaultValue=1
+PDOMapping=0
+
+[20F6]
+ParameterName=Segments settings
+ObjectType=0x8
+;StorageLocation=RAM
+SubNumber=0xD
+
+[20F6sub0]
+ParameterName=Highest sub-index supported
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0005
+AccessType=ro
+DefaultValue=0x0C
+PDOMapping=0
+
+[20F6sub1]
+ParameterName=Segment 1 lenght
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0003
+AccessType=rw
+DefaultValue=1000
+PDOMapping=0
+
+[20F6sub2]
+ParameterName=Segment 2 lenght
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0003
+AccessType=rw
+DefaultValue=1000
+PDOMapping=0
+
+[20F6sub3]
+ParameterName=Segment 3 lenght
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0003
+AccessType=rw
+DefaultValue=1000
+PDOMapping=0
+
+[20F6sub4]
+ParameterName=Segment 4 lenght
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0003
+AccessType=rw
+DefaultValue=1000
+PDOMapping=0
+
+[20F6sub5]
+ParameterName=Rotation timeout segment 1
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0003
+AccessType=rw
+DefaultValue=1500
+PDOMapping=0
+
+[20F6sub6]
+ParameterName=Rotation timeout segment 2
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0003
+AccessType=rw
+DefaultValue=1500
+PDOMapping=0
+
+[20F6sub7]
+ParameterName=Rotation timeout segment 3
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0003
+AccessType=rw
+DefaultValue=1500
+PDOMapping=0
+
+[20F6sub8]
+ParameterName=Rotation timeout segment 4
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0003
+AccessType=rw
+DefaultValue=1500
+PDOMapping=0
+
+[20F6sub9]
+ParameterName=Break timeout segment 1
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0003
+AccessType=rw
+DefaultValue=50
+PDOMapping=0
+
+[20F6subA]
+ParameterName=Break timeout segment 2
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0003
+AccessType=rw
+DefaultValue=50
+PDOMapping=0
+
+[20F6subB]
+ParameterName=Break timeout segment 3
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0003
+AccessType=rw
+DefaultValue=50
+PDOMapping=0
+
+[20F6subC]
+ParameterName=Break timeout segment 4
+ObjectType=0x7
+;StorageLocation=RAM
+DataType=0x0003
+AccessType=rw
+DefaultValue=50
+PDOMapping=0
+
